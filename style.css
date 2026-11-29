@@ -85,7 +85,7 @@ h1 span{display:inline-block;opacity:0;transform:translateY(120%) skewY(8deg);an
 @media(max-width:860px){
  .links{display:none}
  .hero{align-items:flex-start;padding:92px 6vw 30vw;height:auto;min-height:100svh}
- .tower{left:auto;right:-14vw;bottom:14vw;height:56vh;opacity:.9}
+ .tower{left:auto;right:-24vw;bottom:16vw;height:52vh;opacity:.42}.lead,.htext h1{text-shadow:0 2px 14px #000}
  .htext{margin-top:0}
  .cards{grid-template-columns:1fr}
  .nums{grid-template-columns:1fr 1fr}
