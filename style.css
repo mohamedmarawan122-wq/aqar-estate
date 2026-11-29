@@ -14,13 +14,13 @@ a{color:inherit;text-decoration:none}
 .btn:hover{background:var(--o2);transform:translateY(-2px)}
 .btn.big{padding:16px 32px;font-size:18px}
 .ghost{font-weight:700;padding:16px 8px;border-bottom:2px solid #ffffff55}
-.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:center;padding:110px 5vw 18vw}
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;display:flex;align-items:center;padding:90px 5vw 9vw}
 .sun{position:absolute;left:8%;top:6%;width:62vw;height:62vw;max-width:880px;max-height:880px;border-radius:50%;background:radial-gradient(circle,#ff7a2f 0,#ff5a1f55 35%,transparent 68%);filter:blur(10px);opacity:0;animation:sun 2.4s .2s forwards}
 @keyframes sun{to{opacity:.85}}
 .htext{position:relative;z-index:3;max-width:640px}
 .kick{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--o2);margin-bottom:18px;opacity:0;animation:fu .8s .3s forwards}
 .kick i{width:36px;height:2px;background:var(--o)}
-h1{font-weight:900;font-size:clamp(54px,9vw,140px);line-height:1.02;letter-spacing:-.02em}
+h1{font-weight:900;font-size:clamp(50px,7.2vw,120px);line-height:1.02;letter-spacing:-.02em}
 h1 span{display:inline-block;opacity:0;transform:translateY(120%) skewY(8deg);animation:slam .9s cubic-bezier(.2,1.2,.3,1) forwards}
 .l1{animation-delay:.35s!important}.l2{animation-delay:.5s!important;color:var(--o)}.l3{animation-delay:.65s!important}
 @keyframes slam{to{opacity:1;transform:none}}
@@ -33,8 +33,8 @@ h1 span{display:inline-block;opacity:0;transform:translateY(120%) skewY(8deg);an
 .tower .fl{transition-delay:var(--d)}
 .tower .fs{animation:fl 6s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-14px) rotate(2deg)}}
-.giant{position:absolute;left:0;right:0;bottom:-2vw;z-index:1;text-align:center;direction:ltr;line-height:.8;pointer-events:none}
-.giant span{font-family:Anton;font-size:23vw;letter-spacing:-.01em;display:inline-block;color:transparent;background:repeating-linear-gradient(100deg,#6a6a6e 0 22px,#3a3a3d 22px 44px,#8b8b90 44px 52px),linear-gradient(#fff,#fff);-webkit-background-clip:text;background-clip:text;background-size:200% 100%;animation:str 14s linear infinite,rise 1.2s .1s cubic-bezier(.2,.9,.2,1) both;opacity:.95}
+.giant{position:absolute;left:0;right:0;bottom:-1.5vw;z-index:1;text-align:center;direction:ltr;line-height:.8;pointer-events:none}
+.giant span{font-family:Anton;font-size:21vw;letter-spacing:-.01em;display:inline-block;color:transparent;background:repeating-linear-gradient(100deg,#6a6a6e 0 22px,#3a3a3d 22px 44px,#8b8b90 44px 52px),linear-gradient(#fff,#fff);-webkit-background-clip:text;background-clip:text;background-size:200% 100%;animation:str 14s linear infinite,rise 1.2s .1s cubic-bezier(.2,.9,.2,1) both;opacity:.95}
 @keyframes str{to{background-position:-200% 0}}
 @keyframes rise{from{transform:translateY(60%);opacity:0}}
 .dust{position:absolute;inset:0;pointer-events:none;z-index:2}
@@ -84,7 +84,7 @@ h1 span{display:inline-block;opacity:0;transform:translateY(120%) skewY(8deg);an
 .rv{opacity:0;transform:translateY(40px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
 @media(max-width:860px){
  .links{display:none}
- .hero{align-items:flex-start;padding:100px 6vw 30vw}
+ .hero{align-items:flex-start;padding:92px 6vw 30vw;height:auto;min-height:100svh}
  .tower{left:auto;right:-14vw;bottom:14vw;height:56vh;opacity:.9}
  .htext{margin-top:0}
  .cards{grid-template-columns:1fr}
