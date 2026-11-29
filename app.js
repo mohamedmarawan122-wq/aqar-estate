@@ -84,5 +84,5 @@ var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isInte
 document.querySelectorAll('[data-to]').forEach(function(e){co.observe(e)});
 $('#form').addEventListener('submit',function(e){e.preventDefault();
   var t='أهلاً ذروة، أنا '+$('#fn').value+' ('+$('#fp').value+') مهتم بـ '+$('#ft').value+' وعايز أحجز زيارة للموقع. (رسالة من موقع تجريبي)';
-  window.open('https://wa.me/201000000000?text='+encodeURIComponent(t),'_blank')});
+  try{t+='\n'+OrderTrack.tag(OrderTrack.log({item:$('#ft').value,total:0,test:1}))}catch(x){}window.open('https://wa.me/201000000000?text='+encodeURIComponent(t),'_blank')});
 })();
